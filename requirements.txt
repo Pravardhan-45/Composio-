@@ -1,0 +1,3 @@
+python-dotenv
+composio-openai
+openai

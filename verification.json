@@ -1,0 +1,187 @@
+[
+  {
+    "id": 1,
+    "name": "Salesforce",
+    "category": "CRM & Sales",
+    "agent_auth": [
+      "OAuth2",
+      "API Key"
+    ],
+    "agent_self_serve": "yes",
+    "agent_buildability": "ready",
+    "verified_auth": [
+      "OAuth2",
+      "API Key",
+      "Basic"
+    ],
+    "verified_self_serve": "yes",
+    "verified_buildability": "ready",
+    "correct": true,
+    "notes": "Agent missed SOAP/Basic, but got the core patterns entirely correct."
+  },
+  {
+    "id": 11,
+    "name": "Zendesk",
+    "category": "Support & Helpdesk",
+    "agent_auth": [
+      "OAuth2",
+      "API Key"
+    ],
+    "agent_self_serve": "yes",
+    "agent_buildability": "ready",
+    "verified_auth": [
+      "OAuth2",
+      "API Token",
+      "Basic"
+    ],
+    "verified_self_serve": "yes",
+    "verified_buildability": "ready",
+    "correct": true,
+    "notes": "Zendesk allows API Tokens alongside OAuth2. Very buildable."
+  },
+  {
+    "id": 21,
+    "name": "Slack",
+    "category": "Communications",
+    "agent_auth": [
+      "OAuth2",
+      "Bot Token"
+    ],
+    "agent_self_serve": "yes",
+    "agent_buildability": "ready",
+    "verified_auth": [
+      "OAuth2",
+      "Bot Token"
+    ],
+    "verified_self_serve": "yes",
+    "verified_buildability": "ready",
+    "correct": true,
+    "notes": "Excellent match. MCP also correctly identified."
+  },
+  {
+    "id": 31,
+    "name": "Google Ads",
+    "category": "Marketing & Ads",
+    "agent_auth": [
+      "OAuth2"
+    ],
+    "agent_self_serve": "yes",
+    "agent_buildability": "ready",
+    "verified_auth": [
+      "OAuth2"
+    ],
+    "verified_self_serve": "yes (test acct)",
+    "verified_buildability": "partial",
+    "correct": "partial",
+    "notes": "Production access requires manual business approval; test environments are free."
+  },
+  {
+    "id": 41,
+    "name": "Shopify",
+    "category": "Ecommerce",
+    "agent_auth": [
+      "OAuth2",
+      "API Key"
+    ],
+    "agent_self_serve": "yes",
+    "agent_buildability": "ready",
+    "verified_auth": [
+      "OAuth2",
+      "API Key"
+    ],
+    "verified_self_serve": "yes",
+    "verified_buildability": "ready",
+    "correct": true,
+    "notes": "Free developer / partner account is easy-access. MCP server exists."
+  },
+  {
+    "id": 51,
+    "name": "DataForSEO",
+    "category": "Data & SEO",
+    "agent_auth": [
+      "Basic Auth"
+    ],
+    "agent_self_serve": "yes",
+    "agent_buildability": "ready",
+    "verified_auth": [
+      "Basic Auth"
+    ],
+    "verified_self_serve": "yes",
+    "verified_buildability": "ready",
+    "correct": true,
+    "notes": "Uses standard HTTP Basic with API credentials. Fast integration."
+  },
+  {
+    "id": 58,
+    "name": "Sherlock",
+    "category": "Data & SEO",
+    "agent_auth": [
+      "API Key"
+    ],
+    "agent_self_serve": "yes",
+    "agent_buildability": "ready",
+    "verified_auth": [
+      "None (CLI only)"
+    ],
+    "verified_self_serve": "yes",
+    "verified_buildability": "blocked",
+    "correct": false,
+    "notes": "Agent hallucinated an API. Sherlock is a CLI Python utility with no REST endpoint."
+  },
+  {
+    "id": 61,
+    "name": "GitHub",
+    "category": "Developer & Infra",
+    "agent_auth": [
+      "OAuth2",
+      "PAT"
+    ],
+    "agent_self_serve": "yes",
+    "agent_buildability": "ready",
+    "verified_auth": [
+      "OAuth2",
+      "PAT",
+      "GitHub App"
+    ],
+    "verified_self_serve": "yes",
+    "verified_buildability": "ready",
+    "correct": true,
+    "notes": "Highly documented. MCP is natively supported."
+  },
+  {
+    "id": 71,
+    "name": "Notion",
+    "category": "Productivity & PM",
+    "agent_auth": [
+      "OAuth2",
+      "Internal Token"
+    ],
+    "agent_self_serve": "yes",
+    "agent_buildability": "ready",
+    "verified_auth": [
+      "OAuth2",
+      "Internal Token"
+    ],
+    "verified_self_serve": "yes",
+    "verified_buildability": "ready",
+    "correct": true,
+    "notes": "Self-serve and natively support MCP."
+  },
+  {
+    "id": 90,
+    "name": "PitchBook",
+    "category": "Finance & Fintech",
+    "agent_auth": [
+      "PB-Token"
+    ],
+    "agent_self_serve": "partial",
+    "agent_buildability": "partial",
+    "verified_auth": [
+      "PB-Token"
+    ],
+    "verified_self_serve": "no",
+    "verified_buildability": "blocked",
+    "correct": false,
+    "notes": "Requires standalone enterprise contract; agent missed the strict sales gate."
+  }
+]
