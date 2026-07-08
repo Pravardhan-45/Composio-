@@ -31,8 +31,7 @@ from typing import Any
 
 # ── Optional dependencies (guarded imports — no red lines if not installed) ────
 try:
-    # pyright: ignore[reportMissingImports]
-    from dotenv import load_dotenv  # type: ignore[import-not-found] # noqa: F401
+    from dotenv import load_dotenv  # type: ignore # pyright: ignore[reportMissingImports]
     load_dotenv()
 except ImportError:
     pass  # python-dotenv is optional; env vars can be set directly
